@@ -1,0 +1,26 @@
+etape,regle,nom_fichier,libelle,valeur,action
+EXTRACTION,CAPACITE_NON_CITEE,01_2024.txt,Réanimation,1200,valeur effacée
+ALIMENTATION,DOUBLON,01_2024.txt,SERVICE DE PSYCHATRIE 2,7,ligne ignorée
+ALIMENTATION,CAPACITE_ZERO,01_2025.txt,Cardiolgie,0,valeur effacée
+ALIMENTATION,DOUBLON,01_2025.txt,DERMATOLOGIE,39,ligne ignorée
+ALIMENTATION,CAPACITE_NEGATIVE,02_2025.txt,Unité de chirurgie ambulatoire,-22,valeur effacée
+EXTRACTION,CAPACITE_NON_CITEE,02_2025.txt,Département de neurologie,37,valeur effacée
+EXTRACTION,CAPACITE_NON_CITEE,02_2025.txt,Gynécologie - Obstétrique,1100,valeur effacée
+ALIMENTATION,DOUBLON,02_2025.txt,URGENCES,47,ligne ignorée
+EXTRACTION,CITATION_ABSENTE,03_2024.txt,Allergologie,Le service Allergologie dispose de 36 lits.,ligne rejetée
+ALIMENTATION,CAPACITE_ZERO,03_2025.txt,Service de psychatrie 2,0,valeur effacée
+EXTRACTION,CITATION_ABSENTE,03_2025.txt,Stomatologie,Le service Stomatologie dispose de 24 lits.,ligne rejetée
+EXTRACTION,CAPACITE_NON_CITEE,04_2024.txt,Pédiatrie générale,37,valeur effacée
+ALIMENTATION,CAPACITE_ZERO,04_2025.txt,Hôpital de jour,0,valeur effacée
+ALIMENTATION,DOUBLON,05_2025.txt,UNITÉ DE SOINS PALLIATIFS,21,ligne ignorée
+EXTRACTION,CAPACITE_NON_CITEE,06_2024.txt,Chirurgie,25,valeur effacée
+EXTRACTION,CAPACITE_NON_CITEE,06_2025.txt,Radiologie,14,valeur effacée
+EXTRACTION,CITATION_ABSENTE,06_2025.txt,Urologie,Le service Urologie dispose de 14 lits.,ligne rejetée
+EXTRACTION,JSON_INVALIDE,07_2024.txt,,Invalid JSON: control character (\u0000-\u001F) found while parsing a string at line 48 column 0,document rejeté
+EXTRACTION,CAPACITE_NON_CITEE,08_2024.txt,Pavillon Lavande,14,valeur effacée
+EXTRACTION,CAPACITE_NON_CITEE,08_2025.txt,Pavillon Lavande,31,valeur effacée
+ALIMENTATION,CAPACITE_NEGATIVE,09_2024.txt,Service de pédiatrie 1,-29,valeur effacée
+EXTRACTION,CITATION_ABSENTE,09_2025.txt,Ophtalmologie,Le service Ophtalmologie dispose de 32 lits.,ligne rejetée
+ALIMENTATION,CAPACITE_ZERO,11_2024.txt,Gynécologie-obstétrique,0,valeur effacée
+ALIMENTATION,DOUBLON,11_2024.txt,HÉMATOLOGIE,35,ligne ignorée
+ALIMENTATION,CAPACITE_ZERO,11_2025.txt,Médecine physique et de réadaptation,0,valeur effacée

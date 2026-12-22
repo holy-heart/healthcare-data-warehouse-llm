@@ -1,0 +1,70 @@
+{
+  "note": "Mesures sur les données réelles du projet, qui ne sont pas publiées. La bonne spécialité de chaque nom a été notée à la main, une seule fois.",
+  "volumes": {
+    "etablissements": {
+      "premiere_base": 15,
+      "seconde_base": 20,
+      "total": 35
+    },
+    "services": {
+      "premiere_base": 341,
+      "seconde_base": 197,
+      "total": 538
+    },
+    "sources_dans_l_entrepot": 34,
+    "champs_du_dictionnaire": 26,
+    "specialites_de_reference": 50
+  },
+  "capacites": {
+    "connues": 22,
+    "absentes": 491,
+    "zeros_au_lieu_de_valeurs_absentes": 25,
+    "services": 538
+  },
+  "rapprochement": {
+    "libelles": 499,
+    "identifiables": 383,
+    "methodes": {
+      "Nom le plus proche, sans seuil": {
+        "rapproches": 499,
+        "faux": 289,
+        "precision": 0.4208,
+        "rappel": 0.5405
+      },
+      "Nom le plus proche, seuil 80": {
+        "rapproches": 276,
+        "faux": 79,
+        "precision": 0.7138,
+        "rappel": 0.5065
+      },
+      "Nom le plus proche, seuil 95": {
+        "rapproches": 73,
+        "faux": 0,
+        "precision": 1.0,
+        "rappel": 0.1906
+      },
+      "Règles et alias, sans Jaro-Winkler": {
+        "rapproches": 368,
+        "faux": 1,
+        "precision": 0.9973,
+        "rappel": 0.953
+      },
+      "Méthode retenue": {
+        "rapproches": 371,
+        "faux": 1,
+        "precision": 0.9973,
+        "rappel": 0.9608
+      }
+    },
+    "statuts_methode_retenue": {
+      "AUTOMATIQUE": 371,
+      "INCONNU": 108,
+      "A_VERIFIER": 20
+    }
+  },
+  "services_classes_par_la_methode_retenue": {
+    "AUTOMATIQUE": 409,
+    "INCONNU": 109,
+    "A_VERIFIER": 20
+  }
+}

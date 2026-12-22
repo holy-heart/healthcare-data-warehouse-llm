@@ -1,0 +1,10 @@
+region,ville,hopital,service,lits
+Côte-Claire,Port-Élia,Centre hospitalier de Port-Élia,Cardiologie Nord,32
+Côte-Claire,Port-Élia,Centre hospitalier de Port-Élia,Cardiologie Sud,24
+Hautes-Rives,Rivecourt,Hôpital Jean-Fictif,Cardiologie Nord,12
+Hautes-Rives,Rivecourt,Hôpital Jean-Fictif,Cardiologie Sud,16
+Hautes-Rives,Rivecourt,Polyclinique de l'Écluse,Cardiologie,28
+Hautes-Rives,Valmont,Centre hospitalier de Valmont,Cardiolgie,
+Hautes-Rives,Valmont,Clinique des Tilleuls,Cardiologie,50
+Val-d'Ande,Montclair-sur-Ande,Centre hospitalier de Montclair,Cardiologie Nord,21
+Val-d'Ande,Montclair-sur-Ande,Centre hospitalier de Montclair,Cardiologie Sud,44

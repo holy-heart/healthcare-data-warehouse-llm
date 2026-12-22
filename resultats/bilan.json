@@ -1,0 +1,42 @@
+{
+  "base": "DuckDB (démonstration)",
+  "extraction": "demo",
+  "documents_lus": 22,
+  "documents_rejetes": 1,
+  "lignes_de_service_deposees": 220,
+  "hopitaux": 11,
+  "services": 112,
+  "releves_de_capacite": 215,
+  "capacites_connues": 162,
+  "libelles_differents": 53,
+  "specialites_trouvees": 23,
+  "correspondances": {
+    "EXACT / AUTOMATIQUE": 28,
+    "REGLE / AUTOMATIQUE": 18,
+    "SIMILARITE / AUTOMATIQUE": 3,
+    "SIMILARITE / A_VERIFIER": 1,
+    "SIMILARITE / INCONNU": 3
+  },
+  "anomalies": {
+    "CAPACITE_NEGATIVE": 2,
+    "CAPACITE_NON_CITEE": 8,
+    "CAPACITE_ZERO": 5,
+    "CITATION_ABSENTE": 4,
+    "DOUBLON": 5,
+    "JSON_INVALIDE": 1
+  },
+  "controles": {
+    "Aucun relevé perdu ni ajouté entre la base et l'entrepôt": 0,
+    "Aucune capacité nulle ou négative": 0,
+    "Aucune spécialité attribuée sans être automatique ou validée": 0,
+    "Chaque fait remonte à un document existant": 0,
+    "Chaque libellé a une seule correspondance": 0,
+    "Chaque service appartient à un hôpital": 0,
+    "Le nom d'origine de chaque service est conservé": 0,
+    "Même nombre de lits dans la base et dans l'entrepôt": 0,
+    "Un rapprochement par similarité respecte le seuil": 0,
+    "Un seul hôpital par nom et par commune": 0,
+    "Une seule capacité actuelle par service": 0
+  },
+  "duree_s": 0.71
+}

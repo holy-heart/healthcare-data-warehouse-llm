@@ -1,0 +1,41 @@
+{
+  "libelles": 63,
+  "identifiables": 59,
+  "methodes": {
+    "Nom le plus proche, sans seuil": {
+      "rapproches": 63,
+      "faux": 20,
+      "precision": 0.6825,
+      "rappel": 0.7288
+    },
+    "Nom le plus proche, seuil 80": {
+      "rapproches": 55,
+      "faux": 12,
+      "precision": 0.7818,
+      "rappel": 0.7288
+    },
+    "Nom le plus proche, seuil 95": {
+      "rapproches": 27,
+      "faux": 0,
+      "precision": 1.0,
+      "rappel": 0.4576
+    },
+    "Règles et alias, sans Jaro-Winkler": {
+      "rapproches": 56,
+      "faux": 0,
+      "precision": 1.0,
+      "rappel": 0.9492
+    },
+    "Méthode retenue": {
+      "rapproches": 59,
+      "faux": 0,
+      "precision": 1.0,
+      "rappel": 1.0
+    }
+  },
+  "statuts_methode_retenue": {
+    "AUTOMATIQUE": 59,
+    "INCONNU": 3,
+    "A_VERIFIER": 1
+  }
+}

@@ -1,0 +1,64 @@
+libelle_origine,libelle_nettoye,specialite,statut,methode,score,ecart,alias_retenu
+Cardiolgie,cardiolgie,Cardiologie,AUTOMATIQUE,SIMILARITE,98,8,cardiologie
+Cardiologie,cardiologie,Cardiologie,AUTOMATIQUE,EXACT,100,,cardiologie
+Cardiologie Nord,cardiologie nord,Cardiologie,AUTOMATIQUE,REGLE,,,cardiologie
+Cardiologie Sud,cardiologie sud,Cardiologie,AUTOMATIQUE,REGLE,,,cardiologie
+Chirurgie,chirurgie,Chirurgie générale,AUTOMATIQUE,EXACT,100,,chirurgie
+Chirurgie ambulatoire,chirurgie ambulatoire,Chirurgie ambulatoire,AUTOMATIQUE,EXACT,100,,chirurgie ambulatoire
+Chirurgie générale,chirurgie generale,Chirurgie générale,AUTOMATIQUE,EXACT,100,,chirurgie generale
+Chirurgie orthopédique et traumatologique,chirurgie orthopedique et traumatologique,Orthopédie,AUTOMATIQUE,REGLE,,,chirurgie orthopedique
+Dermatolgie,dermatolgie,Dermatologie,AUTOMATIQUE,SIMILARITE,98,10,dermatologie
+Dermatologie,dermatologie,Dermatologie,AUTOMATIQUE,EXACT,100,,dermatologie
+Département de neurologie,neurologie,Neurologie,AUTOMATIQUE,EXACT,100,,neurologie
+Gynécologie - Obstétrique,gynecologie obstetrique,Gynécologie-obstétrique,AUTOMATIQUE,EXACT,100,,gynecologie obstetrique
+Gynécologie-obstétrique,gynecologie obstetrique,Gynécologie-obstétrique,AUTOMATIQUE,EXACT,100,,gynecologie obstetrique
+Gériatrie aiguë,geriatrie aigue,Gériatrie,AUTOMATIQUE,REGLE,,,geriatrie
+Gérontologie 1,gerontologie 1,Gériatrie,AUTOMATIQUE,REGLE,,,gerontologie
+Hématologie,hematologie,Hématologie,AUTOMATIQUE,EXACT,100,,hematologie
+Hématologie clinique,hematologie clinique,Hématologie,AUTOMATIQUE,REGLE,,,hematologie
+Hôpital de jour,hopital de jour,,INCONNU,SIMILARITE,70,1,hemophiles
+Imagerie 1,imagerie 1,Imagerie médicale,AUTOMATIQUE,REGLE,,,imagerie
+Imagerie médicale,imagerie medicale,Imagerie médicale,AUTOMATIQUE,EXACT,100,,imagerie medicale
+Le Belvédère,le belvedere,,INCONNU,SIMILARITE,68,0,medecine interne
+Maternité,maternite,Gynécologie-obstétrique,AUTOMATIQUE,EXACT,100,,maternite
+Médecine Interne,medecine interne,Médecine interne,AUTOMATIQUE,EXACT,100,,medecine interne
+Médecine gériatrique,medecine geriatrique,Gériatrie,AUTOMATIQUE,EXACT,100,,medecine geriatrique
+Médecine intensive - réanimation,medecine intensive reanimation,Réanimation,AUTOMATIQUE,EXACT,100,,medecine intensive reanimation
+Médecine interne,medecine interne,Médecine interne,AUTOMATIQUE,EXACT,100,,medecine interne
+Médecine physique et de réadaptation,medecine physique et de readaptation,Médecine physique et de réadaptation,AUTOMATIQUE,EXACT,100,,medecine physique et de readaptation
+Médecine vasculaire,medecine vasculaire,Médecine vasculaire,AUTOMATIQUE,EXACT,100,,medecine vasculaire
+Neurochirurgie,neurochirurgie,Neurochirurgie,AUTOMATIQUE,EXACT,100,,neurochirurgie
+Neurologie adultes,neurologie adultes,Neurologie,AUTOMATIQUE,REGLE,,,neurologie
+Néphrologie,nephrologie,Néphrologie,AUTOMATIQUE,EXACT,100,,nephrologie
+Oncologie,oncologie,Oncologie,AUTOMATIQUE,EXACT,100,,oncologie
+Oncologie médicale,oncologie medicale,Oncologie,AUTOMATIQUE,REGLE,,,oncologie
+Orthopedie,orthopedie,Orthopédie,AUTOMATIQUE,EXACT,100,,orthopedie
+Orthopédie,orthopedie,Orthopédie,AUTOMATIQUE,EXACT,100,,orthopedie
+PEDIATRIE,pediatrie,Pédiatrie,AUTOMATIQUE,EXACT,100,,pediatrie
+Pavillon Lavande,pavillon lavande,,INCONNU,SIMILARITE,73,6,maxillo faciale
+Pneumologie,pneumologie,Pneumologie,AUTOMATIQUE,EXACT,100,,pneumologie
+Psychiatrie,psychiatrie,Psychiatrie,AUTOMATIQUE,EXACT,100,,psychiatrie
+Psychiatrie générale,psychiatrie generale,Psychiatrie,AUTOMATIQUE,REGLE,,,psychiatrie
+Pédiatrie,pediatrie,Pédiatrie,AUTOMATIQUE,EXACT,100,,pediatrie
+Pédiatrie générale,pediatrie generale,Pédiatrie,AUTOMATIQUE,REGLE,,,pediatrie
+Radiologie,radiologie,Imagerie médicale,AUTOMATIQUE,EXACT,100,,radiologie
+Radiologie et imagerie médicale,radiologie et imagerie medicale,Imagerie médicale,AUTOMATIQUE,REGLE,,,radiologie
+Rhumatologie,rhumatologie,Rhumatologie,AUTOMATIQUE,EXACT,100,,rhumatologie
+Réanimation,reanimation,Réanimation,AUTOMATIQUE,EXACT,100,,reanimation
+Réanimation polyvalente,reanimation polyvalente,Réanimation,AUTOMATIQUE,REGLE,,,reanimation
+Rééducation,reeducation,Médecine physique et de réadaptation,AUTOMATIQUE,EXACT,100,,reeducation
+Service de chirurgie générale,chirurgie generale,Chirurgie générale,AUTOMATIQUE,EXACT,100,,chirurgie generale
+Service de médecine interne et nutrition,medecine interne et nutrition,Médecine interne,AUTOMATIQUE,REGLE,,,medecine interne
+Service de neurochirurgie,neurochirurgie,Neurochirurgie,AUTOMATIQUE,EXACT,100,,neurochirurgie
+Service de néphrologie et d'hémodialyse,nephrologie et d hemodialyse,Néphrologie,AUTOMATIQUE,REGLE,,,nephrologie
+Service de pneumologie,pneumologie,Pneumologie,AUTOMATIQUE,EXACT,100,,pneumologie
+Service de psychatrie 2,psychatrie 2,Psychiatrie,AUTOMATIQUE,SIMILARITE,94,7,psychiatrie
+Service de pédiatrie 1,pediatrie 1,Pédiatrie,AUTOMATIQUE,REGLE,,,pediatrie
+Service de radiologie A,radiologie a,Imagerie médicale,AUTOMATIQUE,REGLE,,,radiologie
+Service des urgences,urgences,Urgences,AUTOMATIQUE,EXACT,100,,urgences
+Soins palliatifs,soins palliatifs,Soins palliatifs,AUTOMATIQUE,EXACT,100,,soins palliatifs
+Thanatologie,thanatologie,,A_VERIFIER,SIMILARITE,88,6,traumatologie
+Unité de chirurgie ambulatoire,chirurgie ambulatoire,Chirurgie ambulatoire,AUTOMATIQUE,EXACT,100,,chirurgie ambulatoire
+Unité de soins palliatifs,soins palliatifs,Soins palliatifs,AUTOMATIQUE,EXACT,100,,soins palliatifs
+Urgences,urgences,Urgences,AUTOMATIQUE,EXACT,100,,urgences
+Urgences adultes,urgences adultes,Urgences,AUTOMATIQUE,REGLE,,,urgences
