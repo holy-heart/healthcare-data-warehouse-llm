@@ -1,0 +1,47 @@
+{
+  "document": "07_2024.txt",
+  "origine": "exemple_de_demonstration",
+  "etablissement": {
+    "nom": "Institut du Phare",
+    "categorie": "Centre spécialisé",
+    "adresse": "41 avenue des Exemples",
+    "code_postal": "00310",
+    "ville": "Port-Élia",
+    "telephone": "01 99 00 91 30",
+    "email": "contact07@example.org",
+    "capacite_totale": 458,
+    "citation": "Nom : Institut du Phare"
+  },
+  "services": [
+    {
+      "libelle": "Maternité",
+      "capacite": 14,
+      "citation": "- Maternité (14 lits)"
+    },
+    {
+      "libelle": "Service de pneumologie",
+      "capacite": 32,
+      "citation": "- Service de pneumologie (32 lits)"
+    },
+    {
+      "libelle": "Médecine gériatrique",
+      "capacite": 46,
+      "citation": "- Médecine gériatrique (46 lits)"
+    },
+    {
+      "libelle": "Radiologie",
+      "capacite": 58,
+      "citation": "- Radiologie (58 lits)"
+    },
+    {
+      "libelle": "Urgences adultes",
+      "capacite": 58,
+      "citation": "- Urgences adultes (58 lits)"
+    },
+    {
+      "libelle": "Pédiatrie",
+      "capacite": 56,
+      "citation": "- Pédiatrie (56 lits)"
+    },
+    {
+      "libell

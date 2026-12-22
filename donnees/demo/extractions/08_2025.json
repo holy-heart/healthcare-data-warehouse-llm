@@ -1,0 +1,57 @@
+{
+  "document": "08_2025.txt",
+  "origine": "exemple_de_demonstration",
+  "etablissement": {
+    "nom": "Hôpital de la Falaise",
+    "categorie": "CH",
+    "adresse": "1 avenue des Exemples",
+    "code_postal": "00310",
+    "ville": "Port-Élia",
+    "telephone": "01 99 00 68 76",
+    "email": "contact08@example.org",
+    "capacite_totale": 242,
+    "citation": "Hôpital de la Falaise est un établissement de type CH situé à Port-Élia (00310)."
+  },
+  "services": [
+    {
+      "libelle": "Dermatolgie",
+      "capacite": 43,
+      "citation": "Le service « Dermatolgie » compte 43 lits."
+    },
+    {
+      "libelle": "Chirurgie",
+      "capacite": 42,
+      "citation": "Le service « Chirurgie » compte 42 lits."
+    },
+    {
+      "libelle": "Hématologie clinique",
+      "capacite": 55,
+      "citation": "Le service « Hématologie clinique » compte 55 lits."
+    },
+    {
+      "libelle": "Radiologie",
+      "capacite": null,
+      "citation": "Le service « Radiologie » reçoit des patients sur rendez-vous."
+    },
+    {
+      "libelle": "Médecine vasculaire",
+      "capacite": 39,
+      "citation": "Le service « Médecine vasculaire » compte 39 lits."
+    },
+    {
+      "libelle": "Pédiatrie",
+      "capacite": 24,
+      "citation": "Le service « Pédiatrie » compte 24 lits."
+    },
+    {
+      "libelle": "Réanimation polyvalente",
+      "capacite": 22,
+      "citation": "Le service « Réanimation polyvalente » compte 22 lits."
+    },
+    {
+      "libelle": "Pavillon Lavande",
+      "capacite": 31,
+      "citation": "Le service « Pavillon Lavande » reçoit des patients sur rendez-vous."
+    }
+  ]
+}

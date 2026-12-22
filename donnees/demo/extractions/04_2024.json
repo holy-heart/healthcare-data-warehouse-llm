@@ -1,0 +1,77 @@
+{
+  "document": "04_2024.txt",
+  "origine": "exemple_de_demonstration",
+  "etablissement": {
+    "nom": "Hôpital Nord de Rivecourt",
+    "categorie": "CHU",
+    "adresse": "79 avenue des Exemples",
+    "code_postal": "00240",
+    "ville": "Rivecourt",
+    "telephone": "01 99 00 17 10",
+    "email": "contact04@example.org",
+    "capacite_totale": 437,
+    "citation": "Nom : Hôpital Nord de Rivecourt"
+  },
+  "services": [
+    {
+      "libelle": "Neurochirurgie",
+      "capacite": 41,
+      "citation": "- Neurochirurgie (41 lits)"
+    },
+    {
+      "libelle": "Rééducation",
+      "capacite": 24,
+      "citation": "- Rééducation (24 lits)"
+    },
+    {
+      "libelle": "Dermatolgie",
+      "capacite": 18,
+      "citation": "- Dermatolgie (18 lits)"
+    },
+    {
+      "libelle": "Hématologie clinique",
+      "capacite": 46,
+      "citation": "- Hématologie clinique (46 lits)"
+    },
+    {
+      "libelle": "Médecine vasculaire",
+      "capacite": 54,
+      "citation": "- Médecine vasculaire (54 lits)"
+    },
+    {
+      "libelle": "Service de médecine interne et nutrition",
+      "capacite": 51,
+      "citation": "- Service de médecine interne et nutrition (51 lits)"
+    },
+    {
+      "libelle": "Unité de chirurgie ambulatoire",
+      "capacite": 50,
+      "citation": "- Unité de chirurgie ambulatoire (50 lits)"
+    },
+    {
+      "libelle": "Orthopedie",
+      "capacite": 59,
+      "citation": "- Orthopedie (59 lits)"
+    },
+    {
+      "libelle": "Service de néphrologie et d'hémodialyse",
+      "capacite": 28,
+      "citation": "- Service de néphrologie et d'hémodialyse (28 lits)"
+    },
+    {
+      "libelle": "Pédiatrie générale",
+      "capacite": 37,
+      "citation": "- Pédiatrie générale"
+    },
+    {
+      "libelle": "Soins palliatifs",
+      "capacite": 55,
+      "citation": "- Soins palliatifs (55 lits)"
+    },
+    {
+      "libelle": "Hôpital de jour",
+      "capacite": null,
+      "citation": "- Hôpital de jour"
+    }
+  ]
+}

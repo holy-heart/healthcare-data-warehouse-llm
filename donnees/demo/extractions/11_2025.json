@@ -1,0 +1,67 @@
+{
+  "document": "11_2025.txt",
+  "origine": "exemple_de_demonstration",
+  "etablissement": {
+    "nom": "Hôpital Saint-Aubrac",
+    "categorie": "CH",
+    "adresse": "79 avenue des Exemples",
+    "code_postal": "00530",
+    "ville": "Saint-Aubrac",
+    "telephone": "01 99 00 58 93",
+    "email": "contact11@example.org",
+    "capacite_totale": 267,
+    "citation": "Hôpital Saint-Aubrac est un établissement de type CH situé à Saint-Aubrac (00530)."
+  },
+  "services": [
+    {
+      "libelle": "Hématologie",
+      "capacite": 37,
+      "citation": "Le service « Hématologie » compte 37 lits."
+    },
+    {
+      "libelle": "Médecine physique et de réadaptation",
+      "capacite": 0,
+      "citation": "Le service « Médecine physique et de réadaptation » reçoit des patients sur rendez-vous."
+    },
+    {
+      "libelle": "Gynécologie-obstétrique",
+      "capacite": null,
+      "citation": "Le service « Gynécologie-obstétrique » reçoit des patients sur rendez-vous."
+    },
+    {
+      "libelle": "Oncologie médicale",
+      "capacite": 37,
+      "citation": "Le service « Oncologie médicale » compte 37 lits."
+    },
+    {
+      "libelle": "Médecine intensive - réanimation",
+      "capacite": null,
+      "citation": "Le service « Médecine intensive - réanimation » reçoit des patients sur rendez-vous."
+    },
+    {
+      "libelle": "Service de chirurgie générale",
+      "capacite": 34,
+      "citation": "Le service « Service de chirurgie générale » compte 34 lits."
+    },
+    {
+      "libelle": "Imagerie médicale",
+      "capacite": 18,
+      "citation": "Le service « Imagerie médicale » compte 18 lits."
+    },
+    {
+      "libelle": "Chirurgie orthopédique et traumatologique",
+      "capacite": 21,
+      "citation": "Le service « Chirurgie orthopédique et traumatologique » compte 21 lits."
+    },
+    {
+      "libelle": "Service de neurochirurgie",
+      "capacite": 33,
+      "citation": "Le service « Service de neurochirurgie » compte 33 lits."
+    },
+    {
+      "libelle": "Soins palliatifs",
+      "capacite": 47,
+      "citation": "Le service « Soins palliatifs » compte 47 lits."
+    }
+  ]
+}

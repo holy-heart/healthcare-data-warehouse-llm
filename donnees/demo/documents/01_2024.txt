@@ -1,0 +1,21 @@
+FICHE ÉTABLISSEMENT 2024
+
+Nom : Centre hospitalier de Valmont
+Catégorie : CH
+Adresse : 72 avenue des Exemples
+Commune : 00110 Valmont
+Téléphone : 01 99 00 20 92
+Courriel : contact01@example.org
+Capacité totale : 187 lits
+
+Services :
+- Urgences
+- Réanimation (12 lits)
+- Cardiolgie
+- Pneumologie (10 lits)
+- Service de psychatrie 2 (7 lits)
+- Chirurgie ambulatoire (56 lits)
+- Neurologie adultes (28 lits)
+- Dermatologie (40 lits)
+- Chirurgie générale (21 lits)
+- Imagerie 1

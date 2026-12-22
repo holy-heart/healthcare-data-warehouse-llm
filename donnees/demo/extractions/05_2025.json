@@ -1,0 +1,77 @@
+{
+  "document": "05_2025.txt",
+  "origine": "exemple_de_demonstration",
+  "etablissement": {
+    "nom": "Polyclinique de l'Écluse",
+    "categorie": "Clinique",
+    "adresse": "67 avenue des Exemples",
+    "code_postal": "00240",
+    "ville": "Rivecourt",
+    "telephone": "01 99 00 13 26",
+    "email": "contact05@example.org",
+    "capacite_totale": null,
+    "citation": "Polyclinique de l'Écluse est un établissement de type Clinique situé à Rivecourt (00240)."
+  },
+  "services": [
+    {
+      "libelle": "Unité de soins palliatifs",
+      "capacite": 21,
+      "citation": "Le service « Unité de soins palliatifs » compte 21 lits."
+    },
+    {
+      "libelle": "Gynécologie-obstétrique",
+      "capacite": null,
+      "citation": "Le service « Gynécologie-obstétrique » reçoit des patients sur rendez-vous."
+    },
+    {
+      "libelle": "Médecine interne",
+      "capacite": 24,
+      "citation": "Le service « Médecine interne » compte 24 lits."
+    },
+    {
+      "libelle": "Service de neurochirurgie",
+      "capacite": 6,
+      "citation": "Le service « Service de neurochirurgie » compte 6 lits."
+    },
+    {
+      "libelle": "Service de pneumologie",
+      "capacite": 24,
+      "citation": "Le service « Service de pneumologie » compte 24 lits."
+    },
+    {
+      "libelle": "Orthopedie",
+      "capacite": 29,
+      "citation": "Le service « Orthopedie » compte 29 lits."
+    },
+    {
+      "libelle": "Néphrologie",
+      "capacite": 18,
+      "citation": "Le service « Néphrologie » compte 18 lits."
+    },
+    {
+      "libelle": "Hématologie",
+      "capacite": 51,
+      "citation": "Le service « Hématologie » compte 51 lits."
+    },
+    {
+      "libelle": "Médecine vasculaire",
+      "capacite": 33,
+      "citation": "Le service « Médecine vasculaire » compte 33 lits."
+    },
+    {
+      "libelle": "Chirurgie ambulatoire",
+      "capacite": 46,
+      "citation": "Le service « Chirurgie ambulatoire » compte 46 lits."
+    },
+    {
+      "libelle": "Cardiologie",
+      "capacite": 28,
+      "citation": "Le service « Cardiologie » compte 28 lits."
+    },
+    {
+      "libelle": "  UNITÉ DE SOINS PALLIATIFS ",
+      "capacite": 21,
+      "citation": "Le service « Unité de soins palliatifs » compte 21 lits."
+    }
+  ]
+}

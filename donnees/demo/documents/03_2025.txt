@@ -1,0 +1,22 @@
+FICHE ÉTABLISSEMENT 2025
+
+Nom : Hôpital Jean-Fictif
+Catégorie : CHU
+Adresse : 18 avenue des Exemples
+Commune : 00240 Rivecourt
+Téléphone : 01 99 00 90 50
+Courriel : contact03@example.org
+Capacité totale : 341 lits
+
+Services :
+- Pédiatrie générale (57 lits)
+- Service de psychatrie 2
+- Unité de chirurgie ambulatoire (36 lits)
+- Hématologie clinique (38 lits)
+- Maternité (15 lits)
+- Service des urgences (35 lits)
+- Neurologie adultes (51 lits)
+- Unité de soins palliatifs (16 lits)
+- Neurochirurgie (49 lits)
+- Cardiologie Nord (12 lits)
+- Cardiologie Sud (16 lits)

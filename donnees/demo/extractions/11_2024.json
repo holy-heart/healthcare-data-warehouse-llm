@@ -1,0 +1,72 @@
+{
+  "document": "11_2024.txt",
+  "origine": "exemple_de_demonstration",
+  "etablissement": {
+    "nom": "Hôpital Saint-Aubrac",
+    "categorie": null,
+    "adresse": "79 avenue des Exemples",
+    "code_postal": "00530",
+    "ville": "Saint-Aubrac",
+    "telephone": "01 99 00 58 93",
+    "email": null,
+    "capacite_totale": 230,
+    "citation": "HÔPITAL SAINT-AUBRAC"
+  },
+  "services": [
+    {
+      "libelle": "Hématologie",
+      "capacite": 35,
+      "citation": "Hématologie                                | 35"
+    },
+    {
+      "libelle": "Médecine physique et de réadaptation",
+      "capacite": null,
+      "citation": "Médecine physique et de réadaptation       | n.c."
+    },
+    {
+      "libelle": "Gynécologie-obstétrique",
+      "capacite": 0,
+      "citation": "Gynécologie-obstétrique                    | n.c."
+    },
+    {
+      "libelle": "Oncologie médicale",
+      "capacite": 36,
+      "citation": "Oncologie médicale                         | 36"
+    },
+    {
+      "libelle": "Médecine intensive - réanimation",
+      "capacite": null,
+      "citation": "Médecine intensive - réanimation           | n.c."
+    },
+    {
+      "libelle": "Service de chirurgie générale",
+      "capacite": 35,
+      "citation": "Service de chirurgie générale              | 35"
+    },
+    {
+      "libelle": "Imagerie médicale",
+      "capacite": 14,
+      "citation": "Imagerie médicale                          | 14"
+    },
+    {
+      "libelle": "Chirurgie orthopédique et traumatologique",
+      "capacite": 18,
+      "citation": "Chirurgie orthopédique et traumatologique  | 18"
+    },
+    {
+      "libelle": "Service de neurochirurgie",
+      "capacite": 35,
+      "citation": "Service de neurochirurgie                  | 35"
+    },
+    {
+      "libelle": "Soins palliatifs",
+      "capacite": 40,
+      "citation": "Soins palliatifs                           | 40"
+    },
+    {
+      "libelle": "  HÉMATOLOGIE ",
+      "capacite": 35,
+      "citation": "Hématologie                                | 35"
+    }
+  ]
+}

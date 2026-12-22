@@ -1,0 +1,72 @@
+{
+  "document": "05_2024.txt",
+  "origine": "exemple_de_demonstration",
+  "etablissement": {
+    "nom": "Polyclinique de l'Écluse",
+    "categorie": null,
+    "adresse": "67 avenue des Exemples",
+    "code_postal": "00240",
+    "ville": "Rivecourt",
+    "telephone": "01 99 00 13 26",
+    "email": null,
+    "capacite_totale": null,
+    "citation": "POLYCLINIQUE DE L'ÉCLUSE"
+  },
+  "services": [
+    {
+      "libelle": "Unité de soins palliatifs",
+      "capacite": 22,
+      "citation": "Unité de soins palliatifs  | 22"
+    },
+    {
+      "libelle": "Gynécologie-obstétrique",
+      "capacite": null,
+      "citation": "Gynécologie-obstétrique    | n.c."
+    },
+    {
+      "libelle": "Médecine interne",
+      "capacite": 25,
+      "citation": "Médecine interne           | 25"
+    },
+    {
+      "libelle": "Service de neurochirurgie",
+      "capacite": 8,
+      "citation": "Service de neurochirurgie  | 8"
+    },
+    {
+      "libelle": "Service de pneumologie",
+      "capacite": 29,
+      "citation": "Service de pneumologie     | 29"
+    },
+    {
+      "libelle": "Orthopedie",
+      "capacite": 28,
+      "citation": "Orthopedie                 | 28"
+    },
+    {
+      "libelle": "Néphrologie",
+      "capacite": 15,
+      "citation": "Néphrologie                | 15"
+    },
+    {
+      "libelle": "Hématologie",
+      "capacite": 48,
+      "citation": "Hématologie                | 48"
+    },
+    {
+      "libelle": "Médecine vasculaire",
+      "capacite": 36,
+      "citation": "Médecine vasculaire        | 36"
+    },
+    {
+      "libelle": "Chirurgie ambulatoire",
+      "capacite": 45,
+      "citation": "Chirurgie ambulatoire      | 45"
+    },
+    {
+      "libelle": "Cardiologie",
+      "capacite": 23,
+      "citation": "Cardiologie                | 23"
+    }
+  ]
+}

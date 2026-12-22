@@ -1,0 +1,16 @@
+Rapport d'activité 2024
+
+Centre hospitalier de Port-Élia est un établissement de type CH situé à Port-Élia (00310).
+Le service « Médecine Interne » compte 56 lits.
+Le service « Psychiatrie » reçoit des patients sur rendez-vous.
+Le service « Radiologie » reçoit des patients sur rendez-vous.
+Le service « Soins palliatifs » compte 45 lits.
+Le service « PEDIATRIE » reçoit des patients sur rendez-vous.
+Le service « Rhumatologie » compte 48 lits.
+Le service « Chirurgie » reçoit des patients sur rendez-vous.
+Le service « Urgences » reçoit des patients sur rendez-vous.
+Le service « Département de neurologie » compte 29 lits.
+Le service « Pavillon Lavande » reçoit des patients sur rendez-vous.
+Le service « Cardiologie Nord » compte 34 lits.
+Le service « Cardiologie Sud » compte 25 lits.
+Contact : 66 avenue des Exemples, téléphone 01 99 00 25 51, courriel contact06@example.org.

@@ -1,0 +1,77 @@
+{
+  "document": "06_2024.txt",
+  "origine": "exemple_de_demonstration",
+  "etablissement": {
+    "nom": "Centre hospitalier de Port-Élia",
+    "categorie": "CH",
+    "adresse": "66 avenue des Exemples",
+    "code_postal": "00310",
+    "ville": "Port-Élia",
+    "telephone": "01 99 00 25 51",
+    "email": "contact06@example.org",
+    "capacite_totale": null,
+    "citation": "Centre hospitalier de Port-Élia est un établissement de type CH situé à Port-Élia (00310)."
+  },
+  "services": [
+    {
+      "libelle": "Médecine Interne",
+      "capacite": 56,
+      "citation": "Le service « Médecine Interne » compte 56 lits."
+    },
+    {
+      "libelle": "Psychiatrie",
+      "capacite": null,
+      "citation": "Le service « Psychiatrie » reçoit des patients sur rendez-vous."
+    },
+    {
+      "libelle": "Radiologie",
+      "capacite": null,
+      "citation": "Le service « Radiologie » reçoit des patients sur rendez-vous."
+    },
+    {
+      "libelle": "Soins palliatifs",
+      "capacite": 45,
+      "citation": "Le service « Soins palliatifs » compte 45 lits."
+    },
+    {
+      "libelle": "PEDIATRIE",
+      "capacite": null,
+      "citation": "Le service « PEDIATRIE » reçoit des patients sur rendez-vous."
+    },
+    {
+      "libelle": "Rhumatologie",
+      "capacite": 48,
+      "citation": "Le service « Rhumatologie » compte 48 lits."
+    },
+    {
+      "libelle": "Chirurgie",
+      "capacite": 25,
+      "citation": "Le service « Chirurgie » reçoit des patients sur rendez-vous."
+    },
+    {
+      "libelle": "Urgences",
+      "capacite": null,
+      "citation": "Le service « Urgences » reçoit des patients sur rendez-vous."
+    },
+    {
+      "libelle": "Département de neurologie",
+      "capacite": 29,
+      "citation": "Le service « Département de neurologie » compte 29 lits."
+    },
+    {
+      "libelle": "Pavillon Lavande",
+      "capacite": null,
+      "citation": "Le service « Pavillon Lavande » reçoit des patients sur rendez-vous."
+    },
+    {
+      "libelle": "Cardiologie Nord",
+      "capacite": 34,
+      "citation": "Le service « Cardiologie Nord » compte 34 lits."
+    },
+    {
+      "libelle": "Cardiologie Sud",
+      "capacite": 25,
+      "citation": "Le service « Cardiologie Sud » compte 25 lits."
+    }
+  ]
+}

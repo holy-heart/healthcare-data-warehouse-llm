@@ -1,0 +1,82 @@
+{
+  "document": "02_2025.txt",
+  "origine": "exemple_de_demonstration",
+  "etablissement": {
+    "nom": "Clinique des Tilleuls",
+    "categorie": "Clinique",
+    "adresse": "42 avenue des Exemples",
+    "code_postal": "00110",
+    "ville": "Valmont",
+    "telephone": "01 99 00 77 67",
+    "email": "contact02@example.org",
+    "capacite_totale": 283,
+    "citation": "Clinique des Tilleuls est un établissement de type Clinique situé à Valmont (00110)."
+  },
+  "services": [
+    {
+      "libelle": "Gynécologie - Obstétrique",
+      "capacite": 1100,
+      "citation": "Le service « Gynécologie - Obstétrique » compte 11 lits."
+    },
+    {
+      "libelle": "Psychiatrie générale",
+      "capacite": 20,
+      "citation": "Le service « Psychiatrie générale » compte 20 lits."
+    },
+    {
+      "libelle": "Département de neurologie",
+      "capacite": 37,
+      "citation": "Le service « Département de neurologie » reçoit des patients sur rendez-vous."
+    },
+    {
+      "libelle": "Dermatologie",
+      "capacite": 27,
+      "citation": "Le service « Dermatologie » compte 27 lits."
+    },
+    {
+      "libelle": "Gérontologie 1",
+      "capacite": 16,
+      "citation": "Le service « Gérontologie 1 » compte 16 lits."
+    },
+    {
+      "libelle": "Cardiologie",
+      "capacite": 50,
+      "citation": "Le service « Cardiologie » compte 50 lits."
+    },
+    {
+      "libelle": "Médecine vasculaire",
+      "capacite": 27,
+      "citation": "Le service « Médecine vasculaire » compte 27 lits."
+    },
+    {
+      "libelle": "Unité de chirurgie ambulatoire",
+      "capacite": -22,
+      "citation": "Le service « Unité de chirurgie ambulatoire » compte 22 lits."
+    },
+    {
+      "libelle": "Urgences",
+      "capacite": 47,
+      "citation": "Le service « Urgences » compte 47 lits."
+    },
+    {
+      "libelle": "Service de neurochirurgie",
+      "capacite": 17,
+      "citation": "Le service « Service de neurochirurgie » compte 17 lits."
+    },
+    {
+      "libelle": "Orthopédie",
+      "capacite": 21,
+      "citation": "Le service « Orthopédie » compte 21 lits."
+    },
+    {
+      "libelle": "Le Belvédère",
+      "capacite": null,
+      "citation": "Le service « Le Belvédère » reçoit des patients sur rendez-vous."
+    },
+    {
+      "libelle": "  URGENCES ",
+      "capacite": 47,
+      "citation": "Le service « Urgences » compte 47 lits."
+    }
+  ]
+}

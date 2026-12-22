@@ -1,0 +1,78 @@
+code,nom,famille
+PSY,Psychiatrie,Clinique
+PSC,Psychologie clinique,Clinique
+PPS,Pédopsychiatrie,Clinique
+GPS,Gérontopsychiatrie,Clinique
+CAR,Cardiologie,Clinique
+MVA,Médecine vasculaire,Clinique
+ANE,Anesthésie-réanimation,Plateau technique
+REA,Réanimation,Clinique
+URG,Urgences,Clinique
+SAM,SAMU-SMUR,Clinique
+IMA,Imagerie médicale,Plateau technique
+NUC,Médecine nucléaire,Plateau technique
+RTH,Radiothérapie,Clinique
+ONC,Oncologie,Clinique
+HEM,Hématologie,Clinique
+IMM,Immunologie,Clinique
+INF,Maladies infectieuses,Clinique
+CHG,Chirurgie générale,Chirurgie
+CDI,Chirurgie digestive,Chirurgie
+CPE,Chirurgie pédiatrique,Chirurgie
+CPL,Chirurgie plastique,Chirurgie
+CCA,Chirurgie cardiaque,Chirurgie
+CTH,Chirurgie thoracique,Chirurgie
+CVA,Chirurgie vasculaire,Chirurgie
+CAM,Chirurgie ambulatoire,Chirurgie
+MAX,Chirurgie maxillo-faciale et stomatologie,Chirurgie
+NCH,Neurochirurgie,Chirurgie
+ORT,Orthopédie,Chirurgie
+URO,Urologie,Chirurgie
+ORL,ORL,Clinique
+OPH,Ophtalmologie,Clinique
+ODO,Odontologie,Clinique
+GYN,Gynécologie-obstétrique,Clinique
+REP,Médecine et biologie de la reproduction,Clinique
+PED,Pédiatrie,Clinique
+NEO,Néonatologie,Clinique
+NEP,Néphrologie,Clinique
+NEU,Neurologie,Clinique
+MIN,Médecine interne,Clinique
+GAS,Hépato-gastroentérologie,Clinique
+END,Endocrinologie,Clinique
+PNE,Pneumologie,Clinique
+ALL,Allergologie,Clinique
+DER,Dermatologie,Clinique
+RHU,Rhumatologie,Clinique
+GER,Gériatrie,Clinique
+PAL,Soins palliatifs,Clinique
+DOU,Traitement de la douleur,Clinique
+ADD,Addictologie,Clinique
+MPR,Médecine physique et de réadaptation,Clinique
+SPO,Médecine du sport,Clinique
+LEG,Médecine légale,Clinique
+PEN,Médecine pénitentiaire,Clinique
+TRA,Santé au travail,Support
+SPU,Santé publique,Support
+TOX,Toxicologie et antipoison,Clinique
+CON,Consultations externes,Clinique
+EXF,Explorations fonctionnelles,Plateau technique
+BIO,Biochimie,Biologie
+BAC,Bactériologie,Biologie
+VIR,Virologie,Biologie
+PAR,Parasitologie,Biologie
+GEN,Génétique,Biologie
+ANP,Anatomie et cytologie pathologiques,Biologie
+PCO,Pharmacologie,Biologie
+TRF,Transfusion sanguine,Biologie
+PHA,Pharmacie,Support
+HYG,Hygiène hospitalière,Support
+DIE,Diététique,Support
+KIN,Kinésithérapie,Support
+ERG,Ergothérapie,Support
+DIM,Information médicale,Support
+REC,Recherche clinique,Support
+SOC,Service social,Support
+DRH,Direction des ressources humaines,Support
+LOG,Logistique,Support
+BLA,Blanchisserie,Support

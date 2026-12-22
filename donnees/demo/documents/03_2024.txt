@@ -1,0 +1,16 @@
+Rapport d'activité 2024
+
+Hôpital Jean-Fictif est un établissement de type CHU situé à Rivecourt (00240).
+En 2024, il dispose de 324 lits.
+Le service « Pédiatrie générale » compte 51 lits.
+Le service « Service de psychatrie 2 » reçoit des patients sur rendez-vous.
+Le service « Unité de chirurgie ambulatoire » compte 39 lits.
+Le service « Hématologie clinique » compte 36 lits.
+Le service « Maternité » compte 10 lits.
+Le service « Service des urgences » compte 38 lits.
+Le service « Neurologie adultes » compte 45 lits.
+Le service « Unité de soins palliatifs » compte 13 lits.
+Le service « Neurochirurgie » compte 44 lits.
+Le service « Cardiologie Nord » compte 16 lits.
+Le service « Cardiologie Sud » compte 20 lits.
+Contact : 18 avenue des Exemples, téléphone 01 99 00 90 50, courriel contact03@example.org.

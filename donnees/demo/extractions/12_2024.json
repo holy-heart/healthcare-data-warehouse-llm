@@ -1,0 +1,62 @@
+{
+  "document": "12_2024.txt",
+  "origine": "exemple_de_demonstration",
+  "etablissement": {
+    "nom": "Maison de santé des Ormes",
+    "categorie": "Centre spécialisé",
+    "adresse": "49 avenue des Exemples",
+    "code_postal": "00530",
+    "ville": "Saint-Aubrac",
+    "telephone": "01 99 00 43 61",
+    "email": "contact12@example.org",
+    "capacite_totale": 209,
+    "citation": "Maison de santé des Ormes est un établissement de type Centre spécialisé situé à Saint-Aubrac (00530)."
+  },
+  "services": [
+    {
+      "libelle": "Gériatrie aiguë",
+      "capacite": 32,
+      "citation": "Le service « Gériatrie aiguë » compte 32 lits."
+    },
+    {
+      "libelle": "Oncologie",
+      "capacite": 8,
+      "citation": "Le service « Oncologie » compte 8 lits."
+    },
+    {
+      "libelle": "Néphrologie",
+      "capacite": null,
+      "citation": "Le service « Néphrologie » reçoit des patients sur rendez-vous."
+    },
+    {
+      "libelle": "Service de radiologie A",
+      "capacite": null,
+      "citation": "Le service « Service de radiologie A » reçoit des patients sur rendez-vous."
+    },
+    {
+      "libelle": "Psychiatrie générale",
+      "capacite": 18,
+      "citation": "Le service « Psychiatrie générale » compte 18 lits."
+    },
+    {
+      "libelle": "Urgences adultes",
+      "capacite": 56,
+      "citation": "Le service « Urgences adultes » compte 56 lits."
+    },
+    {
+      "libelle": "Hématologie clinique",
+      "capacite": 39,
+      "citation": "Le service « Hématologie clinique » compte 39 lits."
+    },
+    {
+      "libelle": "Gynécologie-obstétrique",
+      "capacite": 30,
+      "citation": "Le service « Gynécologie-obstétrique » compte 30 lits."
+    },
+    {
+      "libelle": "Thanatologie",
+      "capacite": null,
+      "citation": "Le service « Thanatologie » reçoit des patients sur rendez-vous."
+    }
+  ]
+}

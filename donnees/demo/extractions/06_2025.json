@@ -1,0 +1,82 @@
+{
+  "document": "06_2025.txt",
+  "origine": "exemple_de_demonstration",
+  "etablissement": {
+    "nom": "Centre hospitalier de Port-Élia",
+    "categorie": "CH",
+    "adresse": "66 avenue des Exemples",
+    "code_postal": "00310",
+    "ville": "Port-Élia",
+    "telephone": "01 99 00 25 51",
+    "email": "contact06@example.org",
+    "capacite_totale": null,
+    "citation": "Nom : Centre hospitalier de Port-Élia"
+  },
+  "services": [
+    {
+      "libelle": "Médecine Interne",
+      "capacite": 56,
+      "citation": "- Médecine Interne (56 lits)"
+    },
+    {
+      "libelle": "Psychiatrie",
+      "capacite": null,
+      "citation": "- Psychiatrie"
+    },
+    {
+      "libelle": "Radiologie",
+      "capacite": 14,
+      "citation": "- Radiologie"
+    },
+    {
+      "libelle": "Soins palliatifs",
+      "capacite": 48,
+      "citation": "- Soins palliatifs (48 lits)"
+    },
+    {
+      "libelle": "PEDIATRIE",
+      "capacite": null,
+      "citation": "- PEDIATRIE"
+    },
+    {
+      "libelle": "Rhumatologie",
+      "capacite": 46,
+      "citation": "- Rhumatologie (46 lits)"
+    },
+    {
+      "libelle": "Chirurgie",
+      "capacite": null,
+      "citation": "- Chirurgie"
+    },
+    {
+      "libelle": "Urgences",
+      "capacite": null,
+      "citation": "- Urgences"
+    },
+    {
+      "libelle": "Département de neurologie",
+      "capacite": 33,
+      "citation": "- Département de neurologie (33 lits)"
+    },
+    {
+      "libelle": "Pavillon Lavande",
+      "capacite": null,
+      "citation": "- Pavillon Lavande"
+    },
+    {
+      "libelle": "Cardiologie Nord",
+      "capacite": 32,
+      "citation": "- Cardiologie Nord (32 lits)"
+    },
+    {
+      "libelle": "Cardiologie Sud",
+      "capacite": 24,
+      "citation": "- Cardiologie Sud (24 lits)"
+    },
+    {
+      "libelle": "Urologie",
+      "capacite": 14,
+      "citation": "Le service Urologie dispose de 14 lits."
+    }
+  ]
+}

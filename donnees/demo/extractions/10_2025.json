@@ -1,0 +1,57 @@
+{
+  "document": "10_2025.txt",
+  "origine": "exemple_de_demonstration",
+  "etablissement": {
+    "nom": "Clinique du Vieux-Pont",
+    "categorie": null,
+    "adresse": "18 avenue des Exemples",
+    "code_postal": "00420",
+    "ville": "Montclair-sur-Ande",
+    "telephone": "01 99 00 14 49",
+    "email": null,
+    "capacite_totale": 189,
+    "citation": "CLINIQUE DU VIEUX-PONT"
+  },
+  "services": [
+    {
+      "libelle": "Orthopedie",
+      "capacite": 35,
+      "citation": "Orthopedie                                | 35"
+    },
+    {
+      "libelle": "Service de médecine interne et nutrition",
+      "capacite": null,
+      "citation": "Service de médecine interne et nutrition  | n.c."
+    },
+    {
+      "libelle": "Rhumatologie",
+      "capacite": 15,
+      "citation": "Rhumatologie                              | 15"
+    },
+    {
+      "libelle": "Médecine vasculaire",
+      "capacite": 43,
+      "citation": "Médecine vasculaire                       | 43"
+    },
+    {
+      "libelle": "Pneumologie",
+      "capacite": 29,
+      "citation": "Pneumologie                               | 29"
+    },
+    {
+      "libelle": "Gynécologie - Obstétrique",
+      "capacite": 22,
+      "citation": "Gynécologie - Obstétrique                 | 22"
+    },
+    {
+      "libelle": "Service de neurochirurgie",
+      "capacite": 15,
+      "citation": "Service de neurochirurgie                 | 15"
+    },
+    {
+      "libelle": "Hôpital de jour",
+      "capacite": null,
+      "citation": "Hôpital de jour                           | n.c."
+    }
+  ]
+}

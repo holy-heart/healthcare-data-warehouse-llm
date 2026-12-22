@@ -1,0 +1,67 @@
+{
+  "document": "09_2025.txt",
+  "origine": "exemple_de_demonstration",
+  "etablissement": {
+    "nom": "Centre hospitalier de Montclair",
+    "categorie": "CH",
+    "adresse": "25 avenue des Exemples",
+    "code_postal": "00420",
+    "ville": "Montclair-sur-Ande",
+    "telephone": "01 99 00 85 91",
+    "email": "contact09@example.org",
+    "capacite_totale": 271,
+    "citation": "Nom : Centre hospitalier de Montclair"
+  },
+  "services": [
+    {
+      "libelle": "Médecine gériatrique",
+      "capacite": 48,
+      "citation": "- Médecine gériatrique (48 lits)"
+    },
+    {
+      "libelle": "Radiologie et imagerie médicale",
+      "capacite": 11,
+      "citation": "- Radiologie et imagerie médicale (11 lits)"
+    },
+    {
+      "libelle": "Service de pédiatrie 1",
+      "capacite": 28,
+      "citation": "- Service de pédiatrie 1 (28 lits)"
+    },
+    {
+      "libelle": "Médecine Interne",
+      "capacite": null,
+      "citation": "- Médecine Interne"
+    },
+    {
+      "libelle": "Rhumatologie",
+      "capacite": 20,
+      "citation": "- Rhumatologie (20 lits)"
+    },
+    {
+      "libelle": "Neurochirurgie",
+      "capacite": 23,
+      "citation": "- Neurochirurgie (23 lits)"
+    },
+    {
+      "libelle": "Néphrologie",
+      "capacite": 58,
+      "citation": "- Néphrologie (58 lits)"
+    },
+    {
+      "libelle": "Cardiologie Nord",
+      "capacite": 21,
+      "citation": "- Cardiologie Nord (21 lits)"
+    },
+    {
+      "libelle": "Cardiologie Sud",
+      "capacite": 44,
+      "citation": "- Cardiologie Sud (44 lits)"
+    },
+    {
+      "libelle": "Ophtalmologie",
+      "capacite": 32,
+      "citation": "Le service Ophtalmologie dispose de 32 lits."
+    }
+  ]
+}

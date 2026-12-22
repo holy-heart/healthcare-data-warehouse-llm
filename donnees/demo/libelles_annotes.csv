@@ -1,0 +1,64 @@
+libelle,code_specialite
+Cardiolgie,CAR
+Cardiologie,CAR
+Cardiologie Nord,CAR
+Cardiologie Sud,CAR
+Chirurgie,CHG
+Chirurgie ambulatoire,CAM
+Chirurgie générale,CHG
+Chirurgie orthopédique et traumatologique,ORT
+Dermatolgie,DER
+Dermatologie,DER
+Département de neurologie,NEU
+Gynécologie - Obstétrique,GYN
+Gynécologie-obstétrique,GYN
+Gériatrie aiguë,GER
+Gérontologie 1,GER
+Hématologie,HEM
+Hématologie clinique,HEM
+Hôpital de jour,
+Imagerie 1,IMA
+Imagerie médicale,IMA
+Le Belvédère,
+Maternité,GYN
+Médecine Interne,MIN
+Médecine gériatrique,GER
+Médecine intensive - réanimation,REA
+Médecine interne,MIN
+Médecine physique et de réadaptation,MPR
+Médecine vasculaire,MVA
+Neurochirurgie,NCH
+Neurologie adultes,NEU
+Néphrologie,NEP
+Oncologie,ONC
+Oncologie médicale,ONC
+Orthopedie,ORT
+Orthopédie,ORT
+PEDIATRIE,PED
+Pavillon Lavande,
+Pneumologie,PNE
+Psychiatrie,PSY
+Psychiatrie générale,PSY
+Pédiatrie,PED
+Pédiatrie générale,PED
+Radiologie,IMA
+Radiologie et imagerie médicale,IMA
+Rhumatologie,RHU
+Réanimation,REA
+Réanimation polyvalente,REA
+Rééducation,MPR
+Service de chirurgie générale,CHG
+Service de médecine interne et nutrition,MIN
+Service de neurochirurgie,NCH
+Service de néphrologie et d'hémodialyse,NEP
+Service de pneumologie,PNE
+Service de psychatrie 2,PSY
+Service de pédiatrie 1,PED
+Service de radiologie A,IMA
+Service des urgences,URG
+Soins palliatifs,PAL
+Thanatologie,
+Unité de chirurgie ambulatoire,CAM
+Unité de soins palliatifs,PAL
+Urgences,URG
+Urgences adultes,URG

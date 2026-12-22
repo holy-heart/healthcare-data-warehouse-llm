@@ -1,0 +1,23 @@
+FICHE ÉTABLISSEMENT 2024
+
+Nom : Hôpital Nord de Rivecourt
+Catégorie : CHU
+Adresse : 79 avenue des Exemples
+Commune : 00240 Rivecourt
+Téléphone : 01 99 00 17 10
+Courriel : contact04@example.org
+Capacité totale : 437 lits
+
+Services :
+- Neurochirurgie (41 lits)
+- Rééducation (24 lits)
+- Dermatolgie (18 lits)
+- Hématologie clinique (46 lits)
+- Médecine vasculaire (54 lits)
+- Service de médecine interne et nutrition (51 lits)
+- Unité de chirurgie ambulatoire (50 lits)
+- Orthopedie (59 lits)
+- Service de néphrologie et d'hémodialyse (28 lits)
+- Pédiatrie générale
+- Soins palliatifs (55 lits)
+- Hôpital de jour

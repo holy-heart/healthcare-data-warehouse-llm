@@ -1,0 +1,77 @@
+{
+  "document": "04_2025.txt",
+  "origine": "exemple_de_demonstration",
+  "etablissement": {
+    "nom": "Hôpital Nord de Rivecourt",
+    "categorie": null,
+    "adresse": "79 avenue des Exemples",
+    "code_postal": "00240",
+    "ville": "Rivecourt",
+    "telephone": "01 99 00 17 10",
+    "email": null,
+    "capacite_totale": 460,
+    "citation": "HÔPITAL NORD DE RIVECOURT"
+  },
+  "services": [
+    {
+      "libelle": "Neurochirurgie",
+      "capacite": 44,
+      "citation": "Neurochirurgie                            | 44"
+    },
+    {
+      "libelle": "Rééducation",
+      "capacite": 25,
+      "citation": "Rééducation                               | 25"
+    },
+    {
+      "libelle": "Dermatolgie",
+      "capacite": 20,
+      "citation": "Dermatolgie                               | 20"
+    },
+    {
+      "libelle": "Hématologie clinique",
+      "capacite": 49,
+      "citation": "Hématologie clinique                      | 49"
+    },
+    {
+      "libelle": "Médecine vasculaire",
+      "capacite": 54,
+      "citation": "Médecine vasculaire                       | 54"
+    },
+    {
+      "libelle": "Service de médecine interne et nutrition",
+      "capacite": 47,
+      "citation": "Service de médecine interne et nutrition  | 47"
+    },
+    {
+      "libelle": "Unité de chirurgie ambulatoire",
+      "capacite": 49,
+      "citation": "Unité de chirurgie ambulatoire            | 49"
+    },
+    {
+      "libelle": "Orthopedie",
+      "capacite": 55,
+      "citation": "Orthopedie                                | 55"
+    },
+    {
+      "libelle": "Service de néphrologie et d'hémodialyse",
+      "capacite": 28,
+      "citation": "Service de néphrologie et d'hémodialyse   | 28"
+    },
+    {
+      "libelle": "Pédiatrie générale",
+      "capacite": null,
+      "citation": "Pédiatrie générale                        | n.c."
+    },
+    {
+      "libelle": "Soins palliatifs",
+      "capacite": 61,
+      "citation": "Soins palliatifs                          | 61"
+    },
+    {
+      "libelle": "Hôpital de jour",
+      "capacite": 0,
+      "citation": "Hôpital de jour                           | n.c."
+    }
+  ]
+}

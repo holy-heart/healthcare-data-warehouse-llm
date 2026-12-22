@@ -1,0 +1,72 @@
+{
+  "document": "01_2025.txt",
+  "origine": "exemple_de_demonstration",
+  "etablissement": {
+    "nom": "Centre hospitalier de Valmont",
+    "categorie": null,
+    "adresse": "72 avenue des Exemples",
+    "code_postal": "00110",
+    "ville": "Valmont",
+    "telephone": "01 99 00 20 92",
+    "email": null,
+    "capacite_totale": 200,
+    "citation": "CENTRE HOSPITALIER DE VALMONT"
+  },
+  "services": [
+    {
+      "libelle": "Urgences",
+      "capacite": null,
+      "citation": "Urgences                 | n.c."
+    },
+    {
+      "libelle": "Réanimation",
+      "capacite": 12,
+      "citation": "Réanimation              | 12"
+    },
+    {
+      "libelle": "Cardiolgie",
+      "capacite": 0,
+      "citation": "Cardiolgie               | n.c."
+    },
+    {
+      "libelle": "Pneumologie",
+      "capacite": 6,
+      "citation": "Pneumologie              | 6"
+    },
+    {
+      "libelle": "Service de psychatrie 2",
+      "capacite": 11,
+      "citation": "Service de psychatrie 2  | 11"
+    },
+    {
+      "libelle": "Chirurgie ambulatoire",
+      "capacite": 58,
+      "citation": "Chirurgie ambulatoire    | 58"
+    },
+    {
+      "libelle": "Neurologie adultes",
+      "capacite": 35,
+      "citation": "Neurologie adultes       | 35"
+    },
+    {
+      "libelle": "Dermatologie",
+      "capacite": 39,
+      "citation": "Dermatologie             | 39"
+    },
+    {
+      "libelle": "Chirurgie générale",
+      "capacite": 23,
+      "citation": "Chirurgie générale       | 23"
+    },
+    {
+      "libelle": "Imagerie 1",
+      "capacite": null,
+      "citation": "Imagerie 1               | n.c."
+    },
+    {
+      "libelle": "  DERMATOLOGIE ",
+      "capacite": 39,
+      "citation": "Dermatologie             | 39"
+    }
+  ]
+}

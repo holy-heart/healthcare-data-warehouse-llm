@@ -1,0 +1,19 @@
+FICHE ÉTABLISSEMENT 2024
+
+Nom : Clinique du Vieux-Pont
+Catégorie : Clinique
+Adresse : 18 avenue des Exemples
+Commune : 00420 Montclair-sur-Ande
+Téléphone : 01 99 00 14 49
+Courriel : contact10@example.org
+Capacité totale : 166 lits
+
+Services :
+- Orthopedie (39 lits)
+- Service de médecine interne et nutrition
+- Rhumatologie (14 lits)
+- Médecine vasculaire (39 lits)
+- Pneumologie (32 lits)
+- Gynécologie - Obstétrique (17 lits)
+- Service de neurochirurgie (20 lits)
+- Hôpital de jour

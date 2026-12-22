@@ -1,0 +1,20 @@
+FICHE ÉTABLISSEMENT 2025
+
+Nom : Centre hospitalier de Montclair
+Catégorie : CH
+Adresse : 25 avenue des Exemples
+Commune : 00420 Montclair-sur-Ande
+Téléphone : 01 99 00 85 91
+Courriel : contact09@example.org
+Capacité totale : 271 lits
+
+Services :
+- Médecine gériatrique (48 lits)
+- Radiologie et imagerie médicale (11 lits)
+- Service de pédiatrie 1 (28 lits)
+- Médecine Interne
+- Rhumatologie (20 lits)
+- Neurochirurgie (23 lits)
+- Néphrologie (58 lits)
+- Cardiologie Nord (21 lits)
+- Cardiologie Sud (44 lits)

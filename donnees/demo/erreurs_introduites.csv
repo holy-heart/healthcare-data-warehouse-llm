@@ -1,0 +1,26 @@
+document,regle,libelle,detail
+01_2024.txt,CAPACITE_NON_CITEE,Réanimation,deux zéros de trop
+01_2024.txt,DOUBLON,Service de psychatrie 2,même service cité deux fois
+01_2025.txt,CAPACITE_ZERO,Cardiolgie,0 à la place d'une valeur absente
+01_2025.txt,DOUBLON,Dermatologie,même service cité deux fois
+02_2025.txt,CAPACITE_NEGATIVE,Unité de chirurgie ambulatoire,-22 au lieu de 22
+02_2025.txt,CAPACITE_NON_CITEE,Département de neurologie,37 lits inventés
+02_2025.txt,CAPACITE_NON_CITEE,Gynécologie - Obstétrique,deux zéros de trop
+02_2025.txt,DOUBLON,Urgences,même service cité deux fois
+03_2024.txt,CITATION_ABSENTE,Allergologie,"service inventé, absent du document"
+03_2025.txt,CAPACITE_ZERO,Service de psychatrie 2,0 à la place d'une valeur absente
+03_2025.txt,CITATION_ABSENTE,Stomatologie,"service inventé, absent du document"
+04_2024.txt,CAPACITE_NON_CITEE,Pédiatrie générale,37 lits inventés
+04_2025.txt,CAPACITE_ZERO,Hôpital de jour,0 à la place d'une valeur absente
+05_2025.txt,DOUBLON,Unité de soins palliatifs,même service cité deux fois
+06_2024.txt,CAPACITE_NON_CITEE,Chirurgie,25 lits inventés
+06_2025.txt,CAPACITE_NON_CITEE,Radiologie,14 lits inventés
+06_2025.txt,CITATION_ABSENTE,Urologie,"service inventé, absent du document"
+07_2024.txt,JSON_INVALIDE,,réponse coupée
+08_2024.txt,CAPACITE_NON_CITEE,Pavillon Lavande,14 lits inventés
+08_2025.txt,CAPACITE_NON_CITEE,Pavillon Lavande,31 lits inventés
+09_2024.txt,CAPACITE_NEGATIVE,Service de pédiatrie 1,-29 au lieu de 29
+09_2025.txt,CITATION_ABSENTE,Ophtalmologie,"service inventé, absent du document"
+11_2024.txt,CAPACITE_ZERO,Gynécologie-obstétrique,0 à la place d'une valeur absente
+11_2024.txt,DOUBLON,Hématologie,même service cité deux fois
+11_2025.txt,CAPACITE_ZERO,Médecine physique et de réadaptation,0 à la place d'une valeur absente

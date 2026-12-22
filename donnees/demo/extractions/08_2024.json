@@ -1,0 +1,57 @@
+{
+  "document": "08_2024.txt",
+  "origine": "exemple_de_demonstration",
+  "etablissement": {
+    "nom": "Hôpital de la Falaise",
+    "categorie": null,
+    "adresse": "1 avenue des Exemples",
+    "code_postal": "00310",
+    "ville": "Port-Élia",
+    "telephone": "01 99 00 68 76",
+    "email": null,
+    "capacite_totale": 260,
+    "citation": "HÔPITAL DE LA FALAISE"
+  },
+  "services": [
+    {
+      "libelle": "Dermatolgie",
+      "capacite": 46,
+      "citation": "Dermatolgie              | 46"
+    },
+    {
+      "libelle": "Chirurgie",
+      "capacite": 41,
+      "citation": "Chirurgie                | 41"
+    },
+    {
+      "libelle": "Hématologie clinique",
+      "capacite": 53,
+      "citation": "Hématologie clinique     | 53"
+    },
+    {
+      "libelle": "Radiologie",
+      "capacite": null,
+      "citation": "Radiologie               | n.c."
+    },
+    {
+      "libelle": "Médecine vasculaire",
+      "capacite": 43,
+      "citation": "Médecine vasculaire      | 43"
+    },
+    {
+      "libelle": "Pédiatrie",
+      "capacite": 25,
+      "citation": "Pédiatrie                | 25"
+    },
+    {
+      "libelle": "Réanimation polyvalente",
+      "capacite": 15,
+      "citation": "Réanimation polyvalente  | 15"
+    },
+    {
+      "libelle": "Pavillon Lavande",
+      "capacite": 14,
+      "citation": "Pavillon Lavande         | n.c."
+    }
+  ]
+}

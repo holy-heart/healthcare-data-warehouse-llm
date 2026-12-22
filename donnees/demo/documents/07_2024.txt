@@ -1,0 +1,22 @@
+FICHE ÉTABLISSEMENT 2024
+
+Nom : Institut du Phare
+Catégorie : Centre spécialisé
+Adresse : 41 avenue des Exemples
+Commune : 00310 Port-Élia
+Téléphone : 01 99 00 91 30
+Courriel : contact07@example.org
+Capacité totale : 458 lits
+
+Services :
+- Maternité (14 lits)
+- Service de pneumologie (32 lits)
+- Médecine gériatrique (46 lits)
+- Radiologie (58 lits)
+- Urgences adultes (58 lits)
+- Pédiatrie (56 lits)
+- Neurochirurgie (43 lits)
+- Service de chirurgie générale
+- Psychiatrie (22 lits)
+- Cardiologie (52 lits)
+- Dermatolgie (54 lits)

@@ -1,0 +1,72 @@
+{
+  "document": "01_2024.txt",
+  "origine": "exemple_de_demonstration",
+  "etablissement": {
+    "nom": "Centre hospitalier de Valmont",
+    "categorie": "CH",
+    "adresse": "72 avenue des Exemples",
+    "code_postal": "00110",
+    "ville": "Valmont",
+    "telephone": "01 99 00 20 92",
+    "email": "contact01@example.org",
+    "capacite_totale": 187,
+    "citation": "Nom : Centre hospitalier de Valmont"
+  },
+  "services": [
+    {
+      "libelle": "Urgences",
+      "capacite": null,
+      "citation": "- Urgences"
+    },
+    {
+      "libelle": "Réanimation",
+      "capacite": 1200,
+      "citation": "- Réanimation (12 lits)"
+    },
+    {
+      "libelle": "Cardiolgie",
+      "capacite": null,
+      "citation": "- Cardiolgie"
+    },
+    {
+      "libelle": "Pneumologie",
+      "capacite": 10,
+      "citation": "- Pneumologie (10 lits)"
+    },
+    {
+      "libelle": "Service de psychatrie 2",
+      "capacite": 7,
+      "citation": "- Service de psychatrie 2 (7 lits)"
+    },
+    {
+      "libelle": "Chirurgie ambulatoire",
+      "capacite": 56,
+      "citation": "- Chirurgie ambulatoire (56 lits)"
+    },
+    {
+      "libelle": "Neurologie adultes",
+      "capacite": 28,
+      "citation": "- Neurologie adultes (28 lits)"
+    },
+    {
+      "libelle": "Dermatologie",
+      "capacite": 40,
+      "citation": "- Dermatologie (40 lits)"
+    },
+    {
+      "libelle": "Chirurgie générale",
+      "capacite": 21,
+      "citation": "- Chirurgie générale (21 lits)"
+    },
+    {
+      "libelle": "Imagerie 1",
+      "capacite": null,
+      "citation": "- Imagerie 1"
+    },
+    {
+      "libelle": "  SERVICE DE PSYCHATRIE 2 ",
+      "capacite": 7,
+      "citation": "- Service de psychatrie 2 (7 lits)"
+    }
+  ]
+}

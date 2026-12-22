@@ -1,0 +1,18 @@
+HÔPITAL SAINT-AUBRAC
+79 avenue des Exemples, 00530 Saint-Aubrac
+Tél. 01 99 00 58 93
+
+Capacités au 31 décembre 2024
+
+SERVICE                                    | LITS
+Hématologie                                | 35
+Médecine physique et de réadaptation       | n.c.
+Gynécologie-obstétrique                    | n.c.
+Oncologie médicale                         | 36
+Médecine intensive - réanimation           | n.c.
+Service de chirurgie générale              | 35
+Imagerie médicale                          | 14
+Chirurgie orthopédique et traumatologique  | 18
+Service de neurochirurgie                  | 35
+Soins palliatifs                           | 40
+TOTAL                                      | 230

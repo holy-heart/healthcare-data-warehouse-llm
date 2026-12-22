@@ -1,0 +1,188 @@
+alias,code_specialite,exact_seulement
+psychiatrie,PSY,N
+sante mentale,PSY,N
+psychiatrique,PSY,N
+psychiatriques,PSY,N
+psychologie clinique,PSC,N
+psychologie,PSC,N
+psycho oncologie,PSC,N
+pedopsychiatrie,PPS,N
+pedopsychiatrique,PPS,N
+psychiatrie infanto juvenile,PPS,N
+psychiatrie de l enfant,PPS,N
+gerontopsychiatrie,GPS,N
+psychiatrie de la personne agee,GPS,N
+cardiologie,CAR,N
+soins intensifs cardiologiques,CAR,N
+medecine vasculaire,MVA,N
+angiologie,MVA,N
+anesthesie reanimation,ANE,N
+anesthesie,ANE,N
+anesthesie et reanimation,ANE,N
+anesthesiologie,ANE,N
+reanimation,REA,N
+medecine intensive reanimation,REA,N
+medecine intensive,REA,N
+urgences,URG,N
+service d accueil des urgences,URG,N
+samu,SAM,N
+smur,SAM,N
+samu smur,SAM,N
+imagerie medicale,IMA,N
+imagerie,IMA,N
+radiologie,IMA,N
+neuroradiologie,IMA,N
+irm,IMA,N
+scanner,IMA,N
+echographie,IMA,N
+medecine nucleaire,NUC,N
+radiotherapie,RTH,N
+oncologie,ONC,N
+cancerologie,ONC,N
+chirurgie carcinologique,ONC,N
+hematologie,HEM,N
+hemophiles,HEM,N
+immunologie,IMM,N
+maladies infectieuses,INF,N
+infectiologie,INF,N
+maladies tropicales,INF,N
+immunodeficience humaine,INF,N
+chirurgie generale,CHG,N
+chirurgie,CHG,O
+chirurgie digestive,CDI,N
+chirurgie viscerale,CDI,N
+chirurgie hepato bilio pancreatique,CDI,N
+chirurgie colorectale,CDI,N
+chirurgie pediatrique,CPE,N
+chirurgie infantile,CPE,N
+chirurgie viscerale pediatrique,CPE,N
+chirurgie plastique,CPL,N
+chirurgie reparatrice,CPL,N
+brules,CPL,N
+chirurgie cardiaque,CCA,N
+chirurgie cardio vasculaire,CCA,N
+chirurgie thoracique,CTH,N
+chirurgie vasculaire,CVA,N
+chirurgie ambulatoire,CAM,N
+chirurgie maxillo faciale,MAX,N
+maxillo faciale,MAX,N
+stomatologie,MAX,N
+neurochirurgie,NCH,N
+orthopedie,ORT,N
+chirurgie orthopedique,ORT,N
+orthopedie et traumatologie,ORT,N
+traumatologie,ORT,N
+urologie,URO,N
+chirurgie urologique,URO,N
+orl,ORL,N
+o r l,ORL,N
+oto rhino laryngologie,ORL,N
+ophtalmologie,OPH,N
+odontologie,ODO,N
+medecine bucco dentaire,ODO,N
+soins dentaires,ODO,N
+traitements dentaires,ODO,N
+gynecologie obstetrique,GYN,N
+gynecologie,GYN,N
+obstetrique,GYN,N
+maternite,GYN,N
+medecine foetale,GYN,N
+chirurgie gynecologique,GYN,N
+biologie de la reproduction,REP,N
+medecine de la reproduction,REP,N
+cecos,REP,N
+pediatrie,PED,N
+neonatologie,NEO,N
+neonatalogie,NEO,N
+nephrologie,NEP,N
+hemodialyse,NEP,N
+dialyse,NEP,N
+neurologie,NEU,N
+neuropediatrie,NEU,N
+medecine interne,MIN,N
+gastro enterologie,GAS,N
+gastroenterologie,GAS,N
+hepato gastroenterologie,GAS,N
+hepato gastro enterologie,GAS,N
+hepatogastroenterologie,GAS,N
+hepatologie,GAS,N
+endoscopie digestive,GAS,N
+endocrinologie,END,N
+diabetologie,END,N
+thyroide,END,N
+pneumologie,PNE,N
+allergologie,ALL,N
+dermatologie,DER,N
+rhumatologie,RHU,N
+geriatrie,GER,N
+gerontologie,GER,N
+medecine geriatrique,GER,N
+geriatrique,GER,N
+soins palliatifs,PAL,N
+traitement de la douleur,DOU,N
+douleur,DOU,N
+addictologie,ADD,N
+medecine physique et de readaptation,MPR,N
+medecine physique,MPR,N
+readaptation,MPR,N
+reeducation,MPR,N
+medecine du sport,SPO,N
+sportifs,SPO,N
+medecine legale,LEG,N
+ucsa,PEN,N
+u c s a,PEN,N
+milieu penitentiaire,PEN,N
+maison d arret,PEN,N
+sante au travail,TRA,N
+pathologie professionnelle,TRA,N
+maladies professionnelles,TRA,N
+sante publique,SPU,N
+epidemiologie,SPU,N
+medecine preventive,SPU,N
+antipoison,TOX,N
+anti poison,TOX,N
+toxicologie,TOX,N
+toxicovigilance,TOX,N
+consultations externes,CON,N
+policlinique,CON,N
+consultations,CON,O
+explorations fonctionnelles,EXF,N
+exploration fonctionnelles,EXF,N
+exploration fonctionnelle,EXF,N
+biochimie,BIO,N
+bacteriologie,BAC,N
+microbiologie,BAC,N
+virologie,VIR,N
+parasitologie,PAR,N
+mycologie,PAR,N
+genetique,GEN,N
+genetique medicale,GEN,N
+anatomie et cytologie pathologiques,ANP,N
+anatomie cytologie pathologiques,ANP,N
+anatomopathologie,ANP,N
+biopathologie,ANP,N
+anatomie pathologique,ANP,N
+pharmacologie,PCO,N
+pharmacocinetique,PCO,N
+transfusion,TRF,N
+transfusionnelle,TRF,N
+hemovigilance,TRF,N
+etablissement francais du sang,TRF,N
+hemotherapie,TRF,N
+pharmacie,PHA,N
+hygiene hospitaliere,HYG,N
+hygiene,HYG,N
+dietetique,DIE,N
+nutrition,DIE,N
+kinesitherapie,KIN,N
+ergotherapie,ERG,N
+information medicale,DIM,N
+dim,DIM,N
+recherche clinique,REC,N
+service social,SOC,N
+social,SOC,N
+direction des ressources humaines,DRH,N
+ressources humaines,DRH,N
+logistique,LOG,N
+blanchisserie,BLA,N
+lingerie,BLA,N

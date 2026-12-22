@@ -1,0 +1,77 @@
+{
+  "document": "03_2024.txt",
+  "origine": "exemple_de_demonstration",
+  "etablissement": {
+    "nom": "Hôpital Jean-Fictif",
+    "categorie": "CHU",
+    "adresse": "18 avenue des Exemples",
+    "code_postal": "00240",
+    "ville": "Rivecourt",
+    "telephone": "01 99 00 90 50",
+    "email": "contact03@example.org",
+    "capacite_totale": 324,
+    "citation": "Hôpital Jean-Fictif est un établissement de type CHU situé à Rivecourt (00240)."
+  },
+  "services": [
+    {
+      "libelle": "Pédiatrie générale",
+      "capacite": 51,
+      "citation": "Le service « Pédiatrie générale » compte 51 lits."
+    },
+    {
+      "libelle": "Service de psychatrie 2",
+      "capacite": null,
+      "citation": "Le service « Service de psychatrie 2 » reçoit des patients sur rendez-vous."
+    },
+    {
+      "libelle": "Unité de chirurgie ambulatoire",
+      "capacite": 39,
+      "citation": "Le service « Unité de chirurgie ambulatoire » compte 39 lits."
+    },
+    {
+      "libelle": "Hématologie clinique",
+      "capacite": 36,
+      "citation": "Le service « Hématologie clinique » compte 36 lits."
+    },
+    {
+      "libelle": "Maternité",
+      "capacite": 10,
+      "citation": "Le service « Maternité » compte 10 lits."
+    },
+    {
+      "libelle": "Service des urgences",
+      "capacite": 38,
+      "citation": "Le service « Service des urgences » compte 38 lits."
+    },
+    {
+      "libelle": "Neurologie adultes",
+      "capacite": 45,
+      "citation": "Le service « Neurologie adultes » compte 45 lits."
+    },
+    {
+      "libelle": "Unité de soins palliatifs",
+      "capacite": 13,
+      "citation": "Le service « Unité de soins palliatifs » compte 13 lits."
+    },
+    {
+      "libelle": "Neurochirurgie",
+      "capacite": 44,
+      "citation": "Le service « Neurochirurgie » compte 44 lits."
+    },
+    {
+      "libelle": "Cardiologie Nord",
+      "capacite": 16,
+      "citation": "Le service « Cardiologie Nord » compte 16 lits."
+    },
+    {
+      "libelle": "Cardiologie Sud",
+      "capacite": 20,
+      "citation": "Le service « Cardiologie Sud » compte 20 lits."
+    },
+    {
+      "libelle": "Allergologie",
+      "capacite": 36,
+      "citation": "Le service Allergologie dispose de 36 lits."
+    }
+  ]
+}

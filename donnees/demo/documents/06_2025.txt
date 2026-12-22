@@ -1,0 +1,22 @@
+FICHE ÉTABLISSEMENT 2025
+
+Nom : Centre hospitalier de Port-Élia
+Catégorie : CH
+Adresse : 66 avenue des Exemples
+Commune : 00310 Port-Élia
+Téléphone : 01 99 00 25 51
+Courriel : contact06@example.org
+
+Services :
+- Médecine Interne (56 lits)
+- Psychiatrie
+- Radiologie
+- Soins palliatifs (48 lits)
+- PEDIATRIE
+- Rhumatologie (46 lits)
+- Chirurgie
+- Urgences
+- Département de neurologie (33 lits)
+- Pavillon Lavande
+- Cardiologie Nord (32 lits)
+- Cardiologie Sud (24 lits)

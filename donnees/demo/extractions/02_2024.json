@@ -1,0 +1,77 @@
+{
+  "document": "02_2024.txt",
+  "origine": "exemple_de_demonstration",
+  "etablissement": {
+    "nom": "Clinique des Tilleuls",
+    "categorie": null,
+    "adresse": "42 avenue des Exemples",
+    "code_postal": "00110",
+    "ville": "Valmont",
+    "telephone": "01 99 00 77 67",
+    "email": null,
+    "capacite_totale": 275,
+    "citation": "CLINIQUE DES TILLEULS"
+  },
+  "services": [
+    {
+      "libelle": "Gynécologie - Obstétrique",
+      "capacite": 16,
+      "citation": "Gynécologie - Obstétrique       | 16"
+    },
+    {
+      "libelle": "Psychiatrie générale",
+      "capacite": 24,
+      "citation": "Psychiatrie générale            | 24"
+    },
+    {
+      "libelle": "Département de neurologie",
+      "capacite": null,
+      "citation": "Département de neurologie       | n.c."
+    },
+    {
+      "libelle": "Dermatologie",
+      "capacite": 23,
+      "citation": "Dermatologie                    | 23"
+    },
+    {
+      "libelle": "Gérontologie 1",
+      "capacite": 15,
+      "citation": "Gérontologie 1                  | 15"
+    },
+    {
+      "libelle": "Cardiologie",
+      "capacite": 52,
+      "citation": "Cardiologie                     | 52"
+    },
+    {
+      "libelle": "Médecine vasculaire",
+      "capacite": 30,
+      "citation": "Médecine vasculaire             | 30"
+    },
+    {
+      "libelle": "Unité de chirurgie ambulatoire",
+      "capacite": 25,
+      "citation": "Unité de chirurgie ambulatoire  | 25"
+    },
+    {
+      "libelle": "Urgences",
+      "capacite": 42,
+      "citation": "Urgences                        | 42"
+    },
+    {
+      "libelle": "Service de neurochirurgie",
+      "capacite": 19,
+      "citation": "Service de neurochirurgie       | 19"
+    },
+    {
+      "libelle": "Orthopédie",
+      "capacite": 15,
+      "citation": "Orthopédie                      | 15"
+    },
+    {
+      "libelle": "Le Belvédère",
+      "capacite": null,
+      "citation": "Le Belvédère                    | n.c."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "document": "09_2024.txt",
+  "origine": "exemple_de_demonstration",
+  "etablissement": {
+    "nom": "Centre hospitalier de Montclair",
+    "categorie": "CH",
+    "adresse": "25 avenue des Exemples",
+    "code_postal": "00420",
+    "ville": "Montclair-sur-Ande",
+    "telephone": "01 99 00 85 91",
+    "email": "contact09@example.org",
+    "capacite_totale": 277,
+    "citation": "Centre hospitalier de Montclair est un établissement de type CH situé à Montclair-sur-Ande (00420)."
+  },
+  "services": [
+    {
+      "libelle": "Médecine gériatrique",
+      "capacite": 43,
+      "citation": "Le service « Médecine gériatrique » compte 43 lits."
+    },
+    {
+      "libelle": "Radiologie et imagerie médicale",
+      "capacite": 14,
+      "citation": "Le service « Radiologie et imagerie médicale » compte 14 lits."
+    },
+    {
+      "libelle": "Service de pédiatrie 1",
+      "capacite": -29,
+      "citation": "Le service « Service de pédiatrie 1 » compte 29 lits."
+    },
+    {
+      "libelle": "Médecine Interne",
+      "capacite": null,
+      "citation": "Le service « Médecine Interne » reçoit des patients sur rendez-vous."
+    },
+    {
+      "libelle": "Rhumatologie",
+      "capacite": 25,
+      "citation": "Le service « Rhumatologie » compte 25 lits."
+    },
+    {
+      "libelle": "Neurochirurgie",
+      "capacite": 24,
+      "citation": "Le service « Neurochirurgie » compte 24 lits."
+    },
+    {
+      "libelle": "Néphrologie",
+      "capacite": 59,
+      "citation": "Le service « Néphrologie » compte 59 lits."
+    },
+    {
+      "libelle": "Cardiologie Nord",
+      "capacite": 26,
+      "citation": "Le service « Cardiologie Nord » compte 26 lits."
+    },
+    {
+      "libelle": "Cardiologie Sud",
+      "capacite": 37,
+      "citation": "Le service « Cardiologie Sud » compte 37 lits."
+    }
+  ]
+}
