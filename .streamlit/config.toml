@@ -1,0 +1,34 @@
+[server]
+enableStaticServing = true
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#0F6B57"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#E9F1EE"
+textColor = "#17302B"
+borderColor = "#C4D3CE"
+baseRadius = "2px"
+font = "Atkinson Hyperlegible, sans-serif"
+headingFont = "Atkinson Hyperlegible, sans-serif"
+
+[[theme.fontFaces]]
+family = "Atkinson Hyperlegible"
+url = "app/static/atkinson-hyperlegible-400.ttf"
+weight = 400
+
+[[theme.fontFaces]]
+family = "Atkinson Hyperlegible"
+url = "app/static/atkinson-hyperlegible-700.ttf"
+weight = 700
+
+[[theme.fontFaces]]
+family = "Courier Prime"
+url = "app/static/courier-prime-400.ttf"
+weight = 400
